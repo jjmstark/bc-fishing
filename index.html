@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>BC Fishing</title>
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="BC Fishing">
+<meta name="theme-color" content="#f7f5ef">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar" aria-hidden="true"><span id="clock"></span><i></i><svg width="66" height="14" viewBox="0 0 66 14" fill="currentColor"><rect x="0" y="8" width="3" height="5" rx="1"/><rect x="5" y="6" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="13" rx="1"/><rect x="38" y="1" width="22" height="11" rx="3.5" fill="none" stroke="currentColor"/><rect x="40" y="3" width="16" height="7" rx="2"/><rect x="62" y="4.500" width="2" height="4" rx="1"/></svg></div>
+
+  <main id="screens">
+    <section id="s-map" class="screen on" aria-label="Map">
+      <div id="map"></div>
+      <div class="mapui">
+        <div class="zonecard" id="zonecard"></div>
+        <div class="mapbtns">
+          <button id="b-locate" aria-label="Use my location"><svg viewBox="0 0 24 24"><path d="M21 3 3 10.500l7.500 3L13.500 21z"/></svg></button>
+          <button id="b-layers" aria-label="Map layers"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12.500l9 5 9-5M3 16.500l9 5 9-5"/></svg></button>
+        </div>
+        <div class="mapfoot">
+          <div class="timebar" id="timebar" hidden><b id="t-label"></b><input id="t-hour" type="range" min="0" max="47" value="0" aria-label="Wind forecast hour"></div>
+          <div class="glance" id="glance"></div>
+        </div>
+      </div>
+    </section>
+    <section id="s-weather" class="screen scroll" aria-label="Weather"></section>
+    <section id="s-tides" class="screen scroll" aria-label="Tides"></section>
+    <section id="s-rules" class="screen scroll" aria-label="Rules"></section>
+    <section id="s-updates" class="screen scroll" aria-label="Updates"></section>
+  </main>
+
+  <nav class="tabs" id="tabs">
+    <button data-t="map" class="on"><svg viewBox="0 0 24 24"><path d="m9 4-6 2.500V20l6-2.500 6 2.500 6-2.500V4l-6 2.500zM9 4v13.500M15 6.500V20"/></svg>Map</button>
+    <button data-t="weather"><svg viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 13h15a3 3 0 1 1-3 3M3 17h7a2.500 2.500 0 1 1-2.500 2.500"/></svg>Weather</button>
+    <button data-t="tides"><svg viewBox="0 0 24 24"><path d="M2 9c3 0 3-3 6-3s3 3 6 3 3-3 8-3M2 14c3 0 3-3 6-3s3 3 6 3 3-3 8-3M2 19c3 0 3-3 6-3s3 3 6 3 3-3 8-3"/></svg>Tides</button>
+    <button data-t="rules"><svg viewBox="0 0 24 24"><path d="M3 12c4-6 10-6 14-1l4-3v8l-4-3c-4 5-10 5-14-1zM7.500 11.500h.01"/></svg>Rules</button>
+    <button data-t="updates"><svg viewBox="0 0 24 24"><path d="M6 17V10a6 6 0 1 1 12 0v7l2 1.500H4zM10 21h4"/></svg>Updates<em id="badge" hidden></em></button>
+  </nav>
+
+  <div class="sheetwrap" id="sheet" hidden><div class="shade"></div><div class="sheet" role="dialog" aria-modal="true"><div class="grab"></div><div id="sheetbody"></div></div></div>
+</div>
+<script src="lib/leaflet.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/feeds.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

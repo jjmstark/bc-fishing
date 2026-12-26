@@ -1,0 +1,20 @@
+{
+ "written": "2026-12-26",
+ "items": [
+  {"topic": "Halibut", "areas": "all", "until": "2026-12-31", "now": "Two a day until 11:59 pm on December 31, then closed.",
+   "detail": "Nothing over 112 cm (head on). The possession limit is the same as the daily limit, and the yearly limit is ten. DFO says 2027 rules will be confirmed after meetings in early February. Area 121 has an extra halibut closure offshore.",
+   "chain": [["FN0198", "Opened April 1 at one a day.", "old"], ["FN0927", "Replaced FN0198: two a day from September 1.", "now"], ["FN1355", "Reminder that the fishery closes December 31.", "now"]]},
+  {"topic": "Lingcod and rockfish", "areas": "all", "until": "2027-03-31", "now": "Closed everywhere on the coast right now.",
+   "detail": "Inside waters, such as Areas 13 to 19, reopen May 1, 2027. The closed period for outside waters runs from November 16 through March 31. Area 28 and most of Area 29 are closed all year.",
+   "chain": [["FN0199", "Sets the open and closed dates for inside and outside waters.", "now"]]},
+  {"topic": "Chum salmon", "areas": [11,12,13,14,15,16,17,18,19,20,21,28,29,111,121,123,124,125,126,127], "until": "2027-03-31", "now": "Four a day until March 31, 2027.",
+   "detail": "In Area 29 this covers only Subareas 29-1 to 29-5 and 29-8. The combined limit for all salmon is also four a day.",
+   "chain": [["FN1081", "Set the limit from October 3, 2026.", "now"]]},
+  {"topic": "Baynes Sound shellfish", "areas": [14], "until": "2027-01-31", "now": "Treat Sections A, B and C as closed.",
+   "detail": "Heavy rain closes these sections and later notices reopen them. A and C reopened, then closed again on December 24. I found no notice reopening B since December 10. Check DFO's shellfish map before harvesting.",
+   "chain": [["FN1345", "Section A closed December 10.", "old"], ["FN1373", "Section A reopened.", "old"], ["FN1389", "Section A closed again December 24.", "now"], ["FN1342", "Section C closed December 10.", "old"], ["FN1363", "Section C reopened.", "old"], ["FN1386", "Section C closed again December 24.", "now"], ["FN1341", "Section B closed December 10.", "now"]]},
+  {"topic": "Your licence", "areas": "all", "until": "2027-03-31", "now": "Record every chinook and halibut you keep, right away.",
+   "detail": "Lingcod kept in inside waters must be recorded too. Adult licences also come with an assigned iREC reporting period: you must file that report even if you didn't fish.",
+   "chain": [["FN0201", "Licence conditions from April 1, 2026 to March 31, 2027.", "now"], ["FN0344", "Makes iREC reporting mandatory for adults.", "now"]]}
+ ]
+}
